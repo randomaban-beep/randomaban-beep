@@ -7,9 +7,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=34&lines=B.Tech.+Chemical+Engineering+%40+IIPE+Visakhapatnam+%282023%E2%80%932027%29;Wunder+Fund+Top+6.2%25+%C2%B7+HMEL+3rd+Nationally+%C2%B7+IIT+Delhi+Top+50;Data+Pipelines+%C2%B7+Risk+%26+Execution+Models+%C2%B7+LLM+Agents+%26+RAG;Real+data+only.+Reproducible+code.+Verified+with+tests." />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=900&color=0969DA&center=true&vCenter=true&width=760&height=34&lines=B.Tech.+Chemical+Engineering+%40+IIPE+Visakhapatnam+%282023%E2%80%932027%29;Wunder+Fund+Top+6.2%25+%C2%B7+HMEL+3rd+Nationally+%C2%B7+IIT+Delhi+Top+50;Data+Pipelines+%C2%B7+Risk+%26+Execution+Models+%C2%B7+LLM+Agents+%26+RAG;Real+data+only.+Reproducible+code.+Verified+with+tests." />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=34&lines=B.Tech.+Chemical+Engineering+%40+IIPE+Visakhapatnam+%282023%E2%80%932027%29;Wunder+Fund+Top+6.2%25+%C2%B7+HMEL+3rd+Nationally+%C2%B7+IIT+Delhi+Top+50;Data+Pipelines+%C2%B7+Risk+%26+Execution+Models+%C2%B7+LLM+Agents+%26+RAG;Real+data+only.+Reproducible+code.+Verified+with+tests." alt="Animated typing tagline highlighting education, honors, and focus areas" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=34&lines=B.Tech.+Chemical+Engineering+%40+IIPE+Visakhapatnam+%282023%E2%80%932027%29;Wunder+Fund+Top+6.2%25+%C2%B7+HMEL+3rd+Nationally+%C2%B7+HP+Power+Lab+Top+1.5%25;Data+Pipelines+%C2%B7+Risk+%26+Execution+Models+%C2%B7+LLM+Agents+%26+RAG;Real+data+only.+Reproducible+code.+Verified+with+tests." />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=900&color=0969DA&center=true&vCenter=true&width=760&height=34&lines=B.Tech.+Chemical+Engineering+%40+IIPE+Visakhapatnam+%282023%E2%80%932027%29;Wunder+Fund+Top+6.2%25+%C2%B7+HMEL+3rd+Nationally+%C2%B7+HP+Power+Lab+Top+1.5%25;Data+Pipelines+%C2%B7+Risk+%26+Execution+Models+%C2%B7+LLM+Agents+%26+RAG;Real+data+only.+Reproducible+code.+Verified+with+tests." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=34&lines=B.Tech.+Chemical+Engineering+%40+IIPE+Visakhapatnam+%282023%E2%80%932027%29;Wunder+Fund+Top+6.2%25+%C2%B7+HMEL+3rd+Nationally+%C2%B7+HP+Power+Lab+Top+1.5%25;Data+Pipelines+%C2%B7+Risk+%26+Execution+Models+%C2%B7+LLM+Agents+%26+RAG;Real+data+only.+Reproducible+code.+Verified+with+tests." alt="Animated typing tagline highlighting education, honors, and focus areas" />
 </picture>
 
 <br />
@@ -64,7 +64,7 @@
 ## About Me
 
 <p align="center">
-  <img src="./assets/about-dark.svg?v=5" alt="About Md Aban Zeya — Chemical Engineering at IIPE Visakhapatnam (2023–2027), exploring Data Analytics, ML, AI Engineering, and Quantitative Finance" width="100%" />
+  <img src="./assets/about-dark.svg?v=6" alt="About Md Aban Zeya — Chemical Engineering at IIPE Visakhapatnam (2023–2027), exploring Data Analytics, ML, AI Engineering, and Quantitative Finance" width="100%" />
 </p>
 
 ---
@@ -73,9 +73,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/scholastic-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/scholastic-light.svg" />
-    <img src="./assets/scholastic-dark.svg" alt="Scholastic Achievements: Wunder Fund Top 6.2%, HMEL i-QUEST 3rd Nationally, IIT Delhi Top 50, HPCL Top 1.5%, IIT Delhi Finance & Quant Finalist, KEN Case Semi-Finalist" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/scholastic-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/scholastic-light.svg?v=2" />
+    <img src="./assets/scholastic-dark.svg?v=2" alt="Scholastic Achievements of Md Aban Zeya" width="100%" />
   </picture>
 </p>
 
