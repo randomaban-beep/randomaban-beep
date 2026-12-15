@@ -1,0 +1,110 @@
+<svg width="860" height="270" viewBox="0 0 860 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="860" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060913" />
+      <stop offset="55%" stop-color="#0B1222" />
+      <stop offset="100%" stop-color="#0D162B" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(35) scale(360 180)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 190) rotate(-20) scale(260 160)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <pattern id="gridPattern" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.65" opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <style>
+    .pulseDot { animation: pulse 2s ease-in-out infinite; }
+    .cursorBlink { animation: blink 1.1s step-end infinite; }
+    .flowEdge { stroke-dasharray: 5 5; animation: flow 1.8s linear infinite; }
+    .nodeGlow1 { animation: nodePulse 3s ease-in-out infinite 0s; }
+    .nodeGlow2 { animation: nodePulse 3s ease-in-out infinite 0.6s; }
+    .nodeGlow3 { animation: nodePulse 3s ease-in-out infinite 1.2s; }
+    .nodeGlow4 { animation: nodePulse 3s ease-in-out infinite 1.8s; }
+    .nodeGlow5 { animation: nodePulse 3s ease-in-out infinite 2.4s; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes flow { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+    @keyframes nodePulse { 0%, 100% { stroke-opacity: 0.35; } 50% { stroke-opacity: 1; } }
+  </style>
+
+  <!-- Base Container -->
+  <rect width="860" height="270" rx="16" fill="url(#heroBg)" stroke="#1E293B" stroke-width="1.5" />
+  <rect width="860" height="270" rx="16" fill="url(#gridPattern)" />
+  <rect width="860" height="270" rx="16" fill="url(#glowCyan)" />
+  <rect width="860" height="270" rx="16" fill="url(#glowPurple)" />
+
+  <!-- Top Status Pill -->
+  <rect x="34" y="26" width="248" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+  <circle class="pulseDot" cx="50" cy="39" r="4" fill="#34D399" />
+  <text x="62" y="43" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">OPEN TO AI / ML &amp; QUANT ROLES</text>
+
+  <!-- Name & Title -->
+  <text x="34" y="106" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">
+    Md Aban Zeya
+  </text>
+  <rect x="34" y="120" width="130" height="4" rx="2" fill="url(#accentBar)" />
+
+  <text x="34" y="152" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600">
+    AI Engineer · LangGraph Agents · Hybrid RAG · Quantitative ML
+  </text>
+  <text x="34" y="177" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">
+    B.Tech. Chemical Engineering · IIPE Visakhapatnam (2023–2027)
+  </text>
+
+  <!-- Bottom Terminal Command Line -->
+  <rect x="34" y="204" width="496" height="38" rx="9" fill="#070B14" stroke="#1E293B" stroke-width="1" />
+  <text x="48" y="227" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">$</text>
+  <text x="62" y="227" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">echo "Wunder Fund Top 6.2% · HMEL 3rd Nat. · IIT Delhi Top 50"</text>
+  <rect class="cursorBlink" x="509" y="216" width="7" height="14" rx="1" fill="#38BDF8" />
+
+  <!-- Right Side: Animated Agent Pipeline Card -->
+  <rect x="556" y="26" width="272" height="216" rx="12" fill="#080D1A" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="574" cy="43" r="4" fill="#EF4444" opacity="0.85" />
+  <circle cx="588" cy="43" r="4" fill="#F59E0B" opacity="0.85" />
+  <circle cx="602" cy="43" r="4" fill="#10B981" opacity="0.85" />
+  <text x="620" y="47" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">agent_graph.py</text>
+  <line x1="556" y1="58" x2="828" y2="58" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Animated Graph Edges -->
+  <path class="flowEdge" d="M 626 95 L 672 95" stroke="#38BDF8" stroke-width="1.6" />
+  <path class="flowEdge" d="M 730 95 L 774 95" stroke="#818CF8" stroke-width="1.6" />
+  <path class="flowEdge" d="M 700 112 L 700 144" stroke="#34D399" stroke-width="1.6" />
+  <path class="flowEdge" d="M 655 162 L 620 198" stroke="#38BDF8" stroke-width="1.4" />
+  <path class="flowEdge" d="M 700 176 L 700 198" stroke="#818CF8" stroke-width="1.4" />
+  <path class="flowEdge" d="M 745 162 L 780 198" stroke="#34D399" stroke-width="1.4" />
+
+  <!-- Nodes Row 1 -->
+  <rect class="nodeGlow1" x="574" y="79" width="54" height="32" rx="7" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="601" y="99" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10">Intake</text>
+
+  <rect class="nodeGlow2" x="672" y="79" width="58" height="32" rx="7" fill="#0F172A" stroke="#818CF8" stroke-width="1.4" />
+  <text x="701" y="99" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10">Clarify</text>
+
+  <rect class="nodeGlow3" x="772" y="79" width="44" height="32" rx="7" fill="#0F172A" stroke="#34D399" stroke-width="1.4" />
+  <text x="794" y="99" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10">Tool</text>
+
+  <!-- Node Row 2 (Router) -->
+  <rect class="nodeGlow4" x="646" y="144" width="110" height="32" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="701" y="164" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Send() · Parallel</text>
+
+  <!-- Nodes Row 3 (Outputs) -->
+  <rect class="nodeGlow5" x="574" y="198" width="66" height="28" rx="6" fill="#0F172A" stroke="#34D399" stroke-width="1.2" />
+  <text x="607" y="216" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Agents</text>
+
+  <rect class="nodeGlow5" x="667" y="198" width="66" height="28" rx="6" fill="#0F172A" stroke="#34D399" stroke-width="1.2" />
+  <text x="700" y="216" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Hybrid RAG</text>
+
+  <rect class="nodeGlow5" x="758" y="198" width="58" height="28" rx="6" fill="#0F172A" stroke="#34D399" stroke-width="1.2" />
+  <text x="787" y="216" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Quant</text>
+</svg>

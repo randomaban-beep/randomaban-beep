@@ -1,0 +1,24 @@
+<svg width="860" height="122" viewBox="0 0 860 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .wave { stroke-dasharray: 280; animation: waveFlow 3.5s linear infinite; }
+    @keyframes waveFlow { from { stroke-dashoffset: 280; } to { stroke-dashoffset: 0; } }
+  </style>
+  <rect width="860" height="122" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="0" y="0" width="860" height="3.5" rx="2" fill="#38BDF8" />
+
+  <text x="24" y="34" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="16" font-weight="700">India Power Demand &amp; Weather Analytics Pipeline</text>
+  <rect x="706" y="16" width="132" height="22" rx="6" fill="#0C2A3E" stroke="#38BDF8" stroke-width="0.8" />
+  <text x="772" y="31" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10" font-weight="700">R² 0.793 → 0.866</text>
+
+  <text x="24" y="60" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12.5">
+    Automated Python/SQL pipeline fusing 23,184 hourly grid records &amp; 270,720 weather observations across 6 cities;
+  </text>
+  <text x="24" y="78" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12.5">
+    controlled OLS (7.76 GW/°C above 25°C), sensor-fault checks, FastAPI/ECharts dashboard &amp; daily GitHub Actions CI.
+  </text>
+
+  <text x="24" y="104" fill="#64748B" font-family="ui-monospace, monospace" font-size="10.5">Python · SQL · Statsmodels OLS · FastAPI · ECharts · GitHub Actions</text>
+
+  <!-- Animated sparkline on bottom right -->
+  <path class="wave" d="M 620 105 C 650 88, 675 110, 705 95 C 735 80, 765 104, 795 90 C 815 82, 830 88, 840 84" stroke="#38BDF8" stroke-width="2" fill="none" />
+</svg>

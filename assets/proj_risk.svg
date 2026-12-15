@@ -1,0 +1,24 @@
+<svg width="420" height="175" viewBox="0 0 420 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .curve { stroke-dasharray: 180; animation: draw 3s ease-in-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 180; } 50%, 100% { stroke-dashoffset: 0; } }
+  </style>
+  <rect width="420" height="175" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="0" y="0" width="420" height="3.5" rx="2" fill="#F59E0B" />
+
+  <text x="20" y="34" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Credit Risk Decision Engine</text>
+  <rect x="304" y="18" width="96" height="22" rx="6" fill="#2A1F0A" stroke="#F59E0B" stroke-width="0.8" />
+  <text x="352" y="33" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="10" font-weight="700">0.781 AUC</text>
+
+  <text x="20" y="60" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">30K-account LightGBM + isotonic calibration + 5:1 cost</text>
+  <text x="20" y="77" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">decision matrix cutting expected credit loss by 11.2%.</text>
+
+  <!-- Mini animated ROC / Lift strip -->
+  <rect x="20" y="96" width="380" height="36" rx="8" fill="#070B14" stroke="#1E293B" stroke-width="1" />
+  <path class="curve" d="M 32 125 Q 60 102 104 103" stroke="#FBBF24" stroke-width="2" fill="none" />
+  <text x="118" y="118" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="10" font-weight="700">3.13× Lift</text>
+  <text x="196" y="118" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">Brier .179→.138</text>
+  <text x="312" y="118" fill="#34D399" font-family="ui-monospace, monospace" font-size="10" font-weight="700">-11.2% Loss</text>
+
+  <text x="20" y="156" fill="#64748B" font-family="ui-monospace, monospace" font-size="10.5">LightGBM · TreeSHAP · Isotonic Reg · Pytest · CI</text>
+</svg>
