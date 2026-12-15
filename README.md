@@ -65,9 +65,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg?v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg?v=3" />
-    <img src="./assets/about-dark.svg?v=3" alt="About Md Aban Zeya — Chemical Engineering at IIPE Visakhapatnam (2023–2027), exploring Data Analytics, ML, AI Engineering, and Quantitative Finance" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg?v=4" />
+    <img src="./assets/about-dark.svg?v=4" alt="About Md Aban Zeya — Chemical Engineering at IIPE Visakhapatnam (2023–2027), exploring Data Analytics, ML, AI Engineering, and Quantitative Finance" width="100%" />
   </picture>
 </p>
 
