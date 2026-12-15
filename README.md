@@ -1,13 +1,13 @@
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=randomaban-beep&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views counter for randomaban-beep" />
+  <img src="https://hits.sh/github.com/randomaban-beep.svg?style=flat-square&label=Profile%20views&color=0e75b6" alt="Profile views counter for randomaban-beep" />
 </p>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=165&section=header&text=Md%20Aban%20Zeya&fontSize=42&fontColor=f8fafc&fontAlignY=38&animation=fadeIn&desc=Data%20Science%20%C2%B7%20ML%20%26%20AI%20Engineering%20%C2%B7%20Quant%20Research&descSize=15&descAlignY=62&descColor=94a3b8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a5f&height=165&section=header&text=Md%20Aban%20Zeya&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Data%20Science%20%C2%B7%20ML%20%26%20AI%20Engineering%20%C2%B7%20Quant%20Research&descSize=15&descAlignY=62&descColor=cbd5e1" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=165&section=header&text=Md%20Aban%20Zeya&fontSize=42&fontColor=f8fafc&fontAlignY=38&animation=fadeIn&desc=Data%20Science%20%C2%B7%20ML%20%26%20AI%20Engineering%20%C2%B7%20Quant%20Research&descSize=15&descAlignY=62&descColor=94a3b8" alt="Banner for Md Aban Zeya" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f766e&height=165&section=header&text=Md%20Aban%20Zeya&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Data%20Science%20%C2%B7%20ML%20%26%20AI%20Engineering%20%C2%B7%20Quant%20Research&descSize=15&descAlignY=62&descColor=e2e8f0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:0d9488&height=165&section=header&text=Md%20Aban%20Zeya&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%C2%B7%20ML%20%26%20AI%20Engineering%20%C2%B7%20Quant%20Research&descSize=15&descAlignY=62&descColor=f1f5f9" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f766e&height=165&section=header&text=Md%20Aban%20Zeya&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Data%20Science%20%C2%B7%20ML%20%26%20AI%20Engineering%20%C2%B7%20Quant%20Research&descSize=15&descAlignY=62&descColor=e2e8f0" alt="Banner for Md Aban Zeya" width="100%" />
 </picture>
 
 <picture>
