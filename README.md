@@ -1,57 +1,40 @@
-<div align="center">
-  <img src="./assets/hero.svg" alt="Md Aban Zeya — AI Engineer &amp; Quant ML" width="100%" />
-  <br /><br />
-  <a href="mailto:mdabanzeya571@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mdabanzeya571%40gmail.com-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8" />
-  </a>
-  <a href="https://www.linkedin.com/in/md-aban-zeya-46050b295/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
-  </a>
-  <a href="https://github.com/randomaban-beep">
-    <img src="https://img.shields.io/badge/GitHub-randomaban--beep-0B1120?style=for-the-badge&logo=github&logoColor=F8FAFC" />
-  </a>
-</div>
-
-<br />
-
 <p align="center">
-  <img src="./assets/bento_top.svg" alt="Profile and Scholastic Highlights" width="100%" />
+  <img src="./assets/intro.svg" alt="Md Aban Zeya" width="100%" />
 </p>
 
-<h3 align="left"><code>// Selected Engineering Work</code></h3>
+### About
 
-<p align="center">
-  <a href="https://github.com/randomaban-beep/talent-market-scout">
-    <img src="./assets/proj_scout.svg" alt="Talent Market Scout" width="48.5%" />
-  </a>
-  <img src="./assets/proj_rag.svg" alt="RAGForge — Hybrid RAG" width="48.5%" />
-</p>
+I'm **Md Aban Zeya**, a fourth-year B.Tech. undergraduate in Chemical Engineering at the **Indian Institute of Petroleum & Energy (IIPE), Visakhapatnam** (2023–2027). I build LLM workflows, retrieval pipelines, and statistical/ML models—mostly in Python.
 
-<p align="center">
-  <img src="./assets/proj_qlora.svg" alt="Text-to-SQL QLoRA Fine-Tuning" width="48.5%" />
-  <img src="./assets/proj_risk.svg" alt="Credit Risk Decision Engine" width="48.5%" />
-</p>
+I've worked as an **AI Engineer Intern** at *Mirai School of Technology* (LLM APIs and Streamlit tools), a **Summer Intern** at *HPCL Visakhapatnam*, and a **Growth Associate** at *Consulting Bootcamp*, and I co-founded **IIPE 180 DC**.
 
-<p align="center">
-  <img src="./assets/proj_power.svg" alt="India Power Demand and Weather Pipeline" width="100%" />
-</p>
+---
 
-<br />
+### Scholastic Achievements
 
-<h3 align="left"><code>// Core Stack &amp; GitHub Pulse</code></h3>
+- **Top 6.2%** — *Wunder Connectome*, competitive ML challenge hosted by **Wunder Fund**
+- **3rd Position Nationally** — *HMEL i-QUEST 2026*, engineering innovation competition by HPCL-Mittal Energy Ltd. (Oct 2026)
+- **Top 50 Nationwide** — Intensive Summer School on **Data Privacy**, **IIT Delhi**
+- **Top 1.5%** — *HP Power Lab 2024* by **HPCL**
+- **Finalist** — *Finance Frenzy* and *Quant Decoded*, **IIT Delhi** (2025)
+- **National Semi-Finalist** — *KEN Case Competition 2025* (Zerodha growth & disruption strategy)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,pytorch,fastapi,git,githubactions,vscode,linux&theme=dark" alt="Tech Stack" />
-</p>
+---
 
-<p align="center">
-  <sub><b>AI &amp; ML:</b> LangGraph · LangChain · LangSmith · QLoRA · LightGBM · XGBoost · Scikit-learn · Statsmodels · Streamlit · SQL · Pytest</sub>
-</p>
+### Projects
 
-<br />
+- **[Talent Market Scout](https://github.com/randomaban-beep/talent-market-scout)** — Human-in-the-loop LangGraph agent (`interrupt()`, parallel `Send()` batching, `InMemoryStore`, Adzuna `@tool`) that turns hiring requests into evidence-backed market briefs with deterministic Python metrics.
+- **RAGForge (Adaptive Hybrid RAG)** — Document Q&A combining BM25 and dense retrieval with Reciprocal Rank Fusion, semantic routing, and CrossEncoder reranking (`LangChain`, `OpenAI`, `Streamlit`).
+- **LLM Fine-Tuning for Text-to-SQL** — 4-bit QLoRA fine-tuning of `Qwen2.5-Coder-3B-Instruct` on 1,500 examples (single T4 GPU), lifting exact-match SQL accuracy from **58% to 69% (+11 pts)** on a 200-example held-out set.
+- **Credit Card Default Risk & Decision Engine** — 30K-account `LightGBM` pipeline (**0.781 ROC-AUC**, **3.13×** top-decile lift) with isotonic calibration (Brier `0.179 → 0.138`), TreeSHAP attributions, and a 5:1 cost matrix cutting expected loss by **11.2%**.
+- **India Power Demand & Weather** — Automated Python/SQL pipeline fusing **23,184** hourly grid records and **270,720** weather observations across 6 cities; controlled OLS (**R² 0.793 → 0.866**) with a FastAPI/ECharts dashboard refreshed daily via GitHub Actions.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=randomaban-beep&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8" height="165" alt="GitHub Streak" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api?username=randomaban-beep&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=34D399" height="165" alt="GitHub Stats" />
-</p>
+---
+
+### Stack
+
+`Python` · `SQL` · `C++` · `PyTorch` · `LangGraph` · `LangChain` · `LightGBM` · `XGBoost` · `Scikit-learn` · `Statsmodels` · `FastAPI` · `Streamlit` · `Pytest` · `GitHub Actions`
+
+---
+
+[mdabanzeya571@gmail.com](mailto:mdabanzeya571@gmail.com) · [LinkedIn](https://www.linkedin.com/in/md-aban-zeya-46050b295/) · [GitHub](https://github.com/randomaban-beep)
