@@ -63,16 +63,12 @@
 
 ## About Me
 
-I'm **Md Aban Zeya**, a fourth-year B.Tech. undergraduate in **Chemical Engineering** at the **Indian Institute of Petroleum & Energy (IIPE), Visakhapatnam** (`2023–2027`), exploring opportunities across **Data Analytics, Machine Learning, AI Engineering, and Quantitative Finance**.
-
-Coming from a process-engineering background, I enjoy turning complex, noisy systems into clear, testable models—from statistical forecasting and decision engines to practical LLM applications.
-
-- 📊 **Data & Modeling:** Turning messy real-world datasets into clean pipelines, visual analytics, and interpretable statistical models.
-- 🤖 **AI & ML Systems:** Building retrieval-augmented workflows, fine-tuned open-weight models, and reliable agentic applications.
-- 📈 **Quant & Problem Solving:** Exploring market microstructure, risk modeling, and competitive ML, finance, and case challenges.
-
 <p align="center">
-  <img src="./assets/viz_about.svg" alt="Visual summary of focus areas: Data and Modeling, AI and ML Systems, Quant and Risk" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+    <img src="./assets/about-dark.svg" alt="About Md Aban Zeya — Chemical Engineering at IIPE Visakhapatnam (2023–2027), exploring Data Analytics, ML, AI Engineering, and Quantitative Finance" width="100%" />
+  </picture>
 </p>
 
 ---
