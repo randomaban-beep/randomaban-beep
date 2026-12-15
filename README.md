@@ -71,14 +71,13 @@
 
 ## Scholastic Achievements
 
-| Recognition | Achievement | Host / Event |
-|---|---|---|
-| 🏆 **Top 6.2%** | Competitive machine learning challenge (*Wunder Connectome*) | **Wunder Fund** (global HFT firm) |
-| 🥉 **3rd Nationally** | Engineering innovation competition (*HMEL i-QUEST 2026*) | **HPCL-Mittal Energy Ltd.** (Oct 2026) |
-| 🎓 **Top 50 Nationwide** | Selected for intensive Summer School on **Data Privacy** | **IIT Delhi** |
-| ⚡ **Top 1.5%** | National innovation & energy challenge (*HP Power Lab 2024*) | **HPCL** |
-| 📈 **Finalist** | Competitive finance & quantitative problem-solving (*Finance Frenzy* & *Quant Decoded*) | **IIT Delhi** (2025) |
-| 💡 **National Semi-Finalist** | Proposed a Planned Disruption Strategy for **Zerodha** | **KEN Case Competition 2025** |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/scholastic-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/scholastic-light.svg" />
+    <img src="./assets/scholastic-dark.svg" alt="Scholastic Achievements: Wunder Fund Top 6.2%, HMEL i-QUEST 3rd Nationally, IIT Delhi Top 50, HPCL Top 1.5%, IIT Delhi Finance & Quant Finalist, KEN Case Semi-Finalist" width="100%" />
+  </picture>
+</p>
 
 ---
 
