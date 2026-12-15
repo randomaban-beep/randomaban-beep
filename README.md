@@ -1,10 +1,6 @@
-<p align="right">
-  <img src="https://hits.sh/github.com/randomaban-beep.svg?style=flat-square&label=Profile%20views&color=0e75b6" alt="Profile views counter for randomaban-beep" />
-</p>
-
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Banner for Md Aban Zeya — Data Science, ML & AI Engineering, Quantitative Research" width="100%" />
+<img src="./assets/banner.svg" alt="Banner for MD ABAN ZEYA — Data Science, ML & AI Engineering, Quantitative Research" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=34&lines=B.Tech.+Chemical+Engineering+%40+IIPE+Visakhapatnam+%282023%E2%80%932027%29;Wunder+Fund+Top+6.2%25+%C2%B7+HMEL+3rd+Nationally+%C2%B7+IIT+Delhi+Top+50;Data+Pipelines+%C2%B7+Risk+%26+Execution+Models+%C2%B7+LLM+Agents+%26+RAG;Real+data+only.+Reproducible+code.+Verified+with+tests." />

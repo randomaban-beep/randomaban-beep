@@ -12,12 +12,27 @@
   </defs>
 
   <style>
-    .wave1 {
-      animation: shift1 9s ease-in-out infinite alternate;
+    .wave1 { animation: shift1 9s ease-in-out infinite alternate; }
+    .wave2 { animation: shift2 12s ease-in-out infinite alternate; }
+    .ltr {
+      fill: #F8FAFC;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 38px;
+      font-weight: 800;
+      text-anchor: middle;
     }
-    .wave2 {
-      animation: shift2 12s ease-in-out infinite alternate;
-    }
+    .l1  { animation: floatUp 3.2s ease-in-out infinite 0.00s; }
+    .l2  { animation: floatUp 3.2s ease-in-out infinite 0.12s; }
+    .l3  { animation: floatUp 3.2s ease-in-out infinite 0.24s; }
+    .l4  { animation: floatUp 3.2s ease-in-out infinite 0.36s; }
+    .l5  { animation: floatUp 3.2s ease-in-out infinite 0.48s; }
+    .l6  { animation: floatUp 3.2s ease-in-out infinite 0.60s; }
+    .l7  { animation: floatUp 3.2s ease-in-out infinite 0.72s; }
+    .l8  { animation: floatUp 3.2s ease-in-out infinite 0.84s; }
+    .l9  { animation: floatUp 3.2s ease-in-out infinite 0.96s; }
+    .l10 { animation: floatUp 3.2s ease-in-out infinite 1.08s; }
+    .cursor { animation: blink 1s step-end infinite; }
+
     @keyframes shift1 {
       from { transform: translateX(0px); }
       to { transform: translateX(-38px); }
@@ -26,20 +41,43 @@
       from { transform: translateX(-30px); }
       to { transform: translateX(12px); }
     }
+    @keyframes floatUp {
+      0%, 60%, 100% { transform: translateY(0px); fill: #F8FAFC; }
+      30% { transform: translateY(-5px); fill: #38BDF8; }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
   </style>
 
   <rect width="860" height="156" rx="12" fill="url(#bannerGrad)" />
 
-  <!-- Subtle animated signal waves inside clipped bounds -->
+  <!-- Animated waves -->
   <g opacity="0.9">
-    <path class="wave1" d="M 0 116 Q 110 88, 220 112 T 440 108 T 660 114 T 900 106 L 900 160 L 0 160 Z" fill="url(#waveGrad)" />
-    <path class="wave2" d="M 0 128 Q 140 102, 270 124 T 540 118 T 810 126 T 940 116 L 940 160 L 0 160 Z" fill="#0D1117" opacity="0.32" />
+    <path class="wave1" d="M 0 118 Q 110 92, 220 114 T 440 110 T 660 116 T 900 108 L 900 160 L 0 160 Z" fill="url(#waveGrad)" />
+    <path class="wave2" d="M 0 130 Q 140 106, 270 126 T 540 120 T 810 128 T 940 118 L 940 160 L 0 160 Z" fill="#0D1117" opacity="0.32" />
   </g>
 
-  <text x="430" y="68" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
-    Md Aban Zeya
-  </text>
-  <text x="430" y="100" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">
+  <!-- Recurring kinetic wave name: MD ABAN ZEYA -->
+  <g transform="translate(0, 72)">
+    <text x="272" y="0" class="ltr l1">M</text>
+    <text x="302" y="0" class="ltr l2">D</text>
+
+    <text x="350" y="0" class="ltr l3">A</text>
+    <text x="380" y="0" class="ltr l4">B</text>
+    <text x="410" y="0" class="ltr l5">A</text>
+    <text x="440" y="0" class="ltr l6">N</text>
+
+    <text x="488" y="0" class="ltr l7">Z</text>
+    <text x="518" y="0" class="ltr l8">E</text>
+    <text x="548" y="0" class="ltr l9">Y</text>
+    <text x="578" y="0" class="ltr l10">A</text>
+
+    <rect x="600" y="-26" width="12" height="28" rx="2" fill="#38BDF8" class="cursor" />
+  </g>
+
+  <text x="430" y="106" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500">
     Data Science · ML &amp; AI Engineering · Quantitative Research
   </text>
 </svg>
