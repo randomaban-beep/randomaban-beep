@@ -72,7 +72,7 @@
 ## Scholastic Achievements
 
 <p align="center">
-  <img src="./assets/scholastic-dark.svg?v=5" alt="Scholastic Achievements of Md Aban Zeya" width="100%" />
+  <img src="./assets/scholastic-grid.svg" alt="Scholastic Achievements of Md Aban Zeya" width="100%" />
 </p>
 
 ---

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="464" viewBox="0 0 840 464" role="img" aria-label="Scholastic Achievements of Md Aban Zeya"><style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.outer{fill:#0d1117;stroke:#30363d;stroke-width:1}
+.card{fill:#11161d;stroke:#262c36;stroke-width:1}
+@keyframes flow{from{stroke-dashoffset:28}to{stroke-dashoffset:0}}
+@keyframes glow{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes spinCW{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes spinCCW{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}
+@keyframes sweep{0%{stroke-dashoffset:120}55%,100%{stroke-dashoffset:0}}
+@keyframes b1{0%,100%{height:8px;y:16px}50%{height:16px;y:8px}}
+@keyframes b2{0%,100%{height:16px;y:8px}50%{height:10px;y:14px}}
+@keyframes b3{0%,100%{height:22px;y:2px}50%{height:14px;y:10px}}
+.bus{fill:none;stroke:#21262d;stroke-width:1.1}
+.busFlow{fill:none;stroke-dasharray:5 9;stroke-width:1.4;animation:flow 1.8s linear infinite}
+</style><rect class="outer" x=".5" y=".5" width="839" height="463" rx="12"/><path class="bus" d="M408 88 H432 M408 232 H432 M408 376 H432 M217 152 V168 M623 152 V168 M217 296 V312 M623 296 V312"/><path class="busFlow" stroke="#38BDF8" d="M408 88 H432 M217 152 V168"/><path class="busFlow" stroke="#34D399" d="M408 232 H432 M623 152 V168"/><path class="busFlow" stroke="#C084FC" d="M408 376 H432 M217 296 V312 M623 296 V312"/><g transform="translate(26, 24)"><rect class="card" x="0" y="0" width="382" height="128" rx="10"/><rect x="18" y="16" width="86" height="24" rx="6" fill="#0C2A3E" stroke="#38BDF8" stroke-width="1"/><text x="61.0" y="32" text-anchor="middle" class="mono" fill="#38BDF8" font-size="12" font-weight="700">Top 6.2%</text>
+          <g transform="translate(316, 20)">
+            <line x1="0" y1="22" x2="48" y2="22" stroke="#30363d" stroke-width="1"/>
+            <path d="M2 21 C 12 20, 16 3, 24 3 C 32 3, 36 20, 46 21" fill="none" stroke="#38BDF8" stroke-width="1.7" stroke-linecap="round" style="stroke-dasharray:120;animation:sweep 3.2s ease-in-out infinite"/>
+            <circle cx="39" cy="16" r="3" fill="#38BDF8" style="animation:glow 1.8s ease-in-out infinite"/>
+          </g>
+        <text x="18" y="66" class="sans" fill="#ffffff" font-size="15.5" font-weight="700">Wunder Connectome</text><text x="18" y="90" class="sans" fill="#c9d1d9" font-size="12.8">ML challenge by Wunder Fund</text><text x="18" y="109" class="sans" fill="#c9d1d9" font-size="12.8">(global HFT firm)</text></g><g transform="translate(432, 24)"><rect class="card" x="0" y="0" width="382" height="128" rx="10"/><rect x="18" y="16" width="112" height="24" rx="6" fill="#2A1F0A" stroke="#FBBF24" stroke-width="1"/><text x="74.0" y="32" text-anchor="middle" class="mono" fill="#FBBF24" font-size="12" font-weight="700">3rd National</text>
+          <g transform="translate(328, 18)">
+            <rect x="0" y="14" width="7" height="10" rx="1.5" fill="#FBBF24" opacity="0.45" style="animation:b1 2.2s ease-in-out infinite"/>
+            <rect x="11" y="8" width="7" height="16" rx="1.5" fill="#FBBF24" opacity="0.72" style="animation:b2 2.2s ease-in-out infinite"/>
+            <rect x="22" y="2" width="7" height="22" rx="1.5" fill="#FBBF24" style="animation:b3 2.2s ease-in-out infinite"/>
+          </g>
+        <text x="18" y="66" class="sans" fill="#ffffff" font-size="15.5" font-weight="700">HMEL i-QUEST 2026</text><text x="18" y="90" class="sans" fill="#c9d1d9" font-size="12.8">Engineering innovation challenge</text><text x="18" y="109" class="sans" fill="#c9d1d9" font-size="12.8">HPCL-Mittal Energy Ltd. (Oct 2026)</text></g><g transform="translate(26, 168)"><rect class="card" x="0" y="0" width="382" height="128" rx="10"/><rect x="18" y="16" width="152" height="24" rx="6" fill="#092920" stroke="#34D399" stroke-width="1"/><text x="94.0" y="32" text-anchor="middle" class="mono" fill="#34D399" font-size="12" font-weight="700">Top 50 Nationwide</text>
+          <g transform="translate(346, 32)">
+            <g style="animation:spinCW 12s linear infinite">
+              <circle cx="0" cy="0" r="14" fill="none" stroke="#34D399" stroke-width="1.2" stroke-dasharray="4 4"/>
+              <circle cx="14" cy="0" r="2" fill="#34D399"/>
+            </g>
+            <g style="animation:spinCCW 8s linear infinite">
+              <circle cx="0" cy="0" r="8.5" fill="none" stroke="#38BDF8" stroke-width="1.1" stroke-dasharray="3 3"/>
+              <circle cx="-8.5" cy="0" r="1.8" fill="#38BDF8"/>
+            </g>
+            <circle cx="0" cy="0" r="3" fill="#34D399" style="animation:glow 1.8s ease-in-out infinite"/>
+          </g>
+        <text x="18" y="66" class="sans" fill="#ffffff" font-size="15.5" font-weight="700">IIT Delhi Summer School</text><text x="18" y="90" class="sans" fill="#c9d1d9" font-size="12.8">Intensive Summer School on</text><text x="18" y="109" class="sans" fill="#c9d1d9" font-size="12.8">Data Privacy · IIT Delhi</text></g><g transform="translate(432, 168)"><rect class="card" x="0" y="0" width="382" height="128" rx="10"/><rect x="18" y="16" width="86" height="24" rx="6" fill="#092920" stroke="#34D399" stroke-width="1"/><text x="61.0" y="32" text-anchor="middle" class="mono" fill="#34D399" font-size="12" font-weight="700">Top 1.5%</text>
+          <g transform="translate(316, 20)">
+            <path d="M0 14 H12 L18 4 L25 22 L32 9 L38 14 H48" fill="none" stroke="#34D399" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:120;animation:sweep 3s ease-in-out infinite"/>
+            <circle cx="48" cy="14" r="2.6" fill="#34D399" style="animation:glow 1.8s ease-in-out infinite"/>
+          </g>
+        <text x="18" y="66" class="sans" fill="#ffffff" font-size="15.5" font-weight="700">HP Power Lab 2024</text><text x="18" y="90" class="sans" fill="#c9d1d9" font-size="12.8">National energy &amp; engineering</text><text x="18" y="109" class="sans" fill="#c9d1d9" font-size="12.8">innovation challenge · HPCL</text></g><g transform="translate(26, 312)"><rect class="card" x="0" y="0" width="382" height="128" rx="10"/><rect x="18" y="16" width="86" height="24" rx="6" fill="#172554" stroke="#60A5FA" stroke-width="1"/><text x="61.0" y="32" text-anchor="middle" class="mono" fill="#60A5FA" font-size="12" font-weight="700">Finalist</text>
+          <g transform="translate(316, 20)">
+            <line x1="0" y1="22" x2="48" y2="22" stroke="#30363d" stroke-width="1"/>
+            <path d="M2 20 L14 14 L24 17 L36 7 L46 3" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:120;animation:sweep 3.2s ease-in-out infinite"/>
+            <circle cx="46" cy="3" r="2.8" fill="#60A5FA" style="animation:glow 1.8s ease-in-out infinite"/>
+          </g>
+        <text x="18" y="66" class="sans" fill="#ffffff" font-size="15.5" font-weight="700">Finance Frenzy &amp; Quant Decoded</text><text x="18" y="90" class="sans" fill="#c9d1d9" font-size="12.8">Competitive finance &amp; quant</text><text x="18" y="109" class="sans" fill="#c9d1d9" font-size="12.8">problem-solving · IIT Delhi (2025)</text></g><g transform="translate(432, 312)"><rect class="card" x="0" y="0" width="382" height="128" rx="10"/><rect x="18" y="16" width="184" height="24" rx="6" fill="#27143A" stroke="#C084FC" stroke-width="1"/><text x="110.0" y="32" text-anchor="middle" class="mono" fill="#C084FC" font-size="12" font-weight="700">National Semi-Finalist</text>
+          <g transform="translate(320, 20)">
+            <circle cx="6" cy="14" r="3" fill="#C084FC"/>
+            <circle cx="24" cy="5" r="2.8" fill="#818CF8"/>
+            <circle cx="24" cy="23" r="2.8" fill="#38BDF8"/>
+            <circle cx="44" cy="14" r="3.2" fill="#C084FC" style="animation:glow 1.8s ease-in-out infinite"/>
+            <line x1="9" y1="13" x2="21" y2="6" class="busFlow" stroke="#C084FC"/>
+            <line x1="9" y1="15" x2="21" y2="22" class="busFlow" stroke="#818CF8"/>
+            <line x1="27" y1="6" x2="41" y2="13" class="busFlow" stroke="#C084FC"/>
+            <line x1="27" y1="22" x2="41" y2="15" class="busFlow" stroke="#38BDF8"/>
+          </g>
+        <text x="18" y="66" class="sans" fill="#ffffff" font-size="15.5" font-weight="700">KEN Case Competition 2025</text><text x="18" y="90" class="sans" fill="#c9d1d9" font-size="12.8">Planned Disruption Strategy</text><text x="18" y="109" class="sans" fill="#c9d1d9" font-size="12.8">for Zerodha (2025)</text></g></svg>
