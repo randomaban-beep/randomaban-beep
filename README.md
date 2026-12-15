@@ -88,137 +88,37 @@ Coming from a process-engineering background, I enjoy turning complex, noisy sys
 
 ## Featured Projects
 
-### 1. ⚡ India Power Demand & Weather Pipeline · `Built`
-<p>
-  <a href="https://github.com/randomaban-beep/india-power-demand-pipeline"><img src="https://img.shields.io/badge/Repo-india--power--demand--pipeline-181717?style=flat-square&logo=github" alt="India Power Demand repository" /></a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<p align="center">
+  <a href="https://github.com/randomaban-beep/india-power-demand-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_power-dark.svg" /><img alt="india-power-demand-pipeline" src="assets/card_power-light.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/randomaban-beep/Default-of-Credit-Card-Clients"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_credit-dark.svg" /><img alt="Default-of-Credit-Card-Clients" src="assets/card_credit-light.svg" width="49%" /></picture></a>
 </p>
 
-<a href="https://github.com/randomaban-beep/india-power-demand-pipeline">
-  <img src="./assets/viz_power.svg" alt="Animated OLS temperature-demand chart: +7.76 GW/degC above 25C, R2 0.793 to 0.866" width="100%" />
-</a>
+<p align="center">
+  <a href="https://github.com/randomaban-beep/QR-Execution-Impact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_exec-dark.svg" /><img alt="QR-Execution-Impact" src="assets/card_exec-light.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/randomaban-beep/RAGForge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_rag-dark.svg" /><img alt="RAGForge" src="assets/card_rag-light.svg" width="49%" /></picture></a>
+</p>
 
-- **Problem:** Quantify how temperature anomalies and solar generation drive India's electricity demand using clean, continuously updated grid and weather telemetry.
-- **Approach:** Built an automated Python/SQL pipeline combining hourly grid and city-level weather observations with sensor-fault validation, Grid-India cross-checks, daily GitHub Actions refreshes, controlled OLS regression with robust SEs, and an interactive FastAPI + ECharts dashboard.
-- **Result:** Integrated **23,184** hourly grid records and **270,720** weather observations across **6 cities**; estimated a **`7.76 GW/°C`** demand association above `25°C`, lifting model **`R²` from `0.793` to `0.866`**.
+<p align="center">
+  <a href="https://github.com/randomaban-beep/talent-market-scout"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_scout-dark.svg" /><img alt="talent-market-scout" src="assets/card_scout-light.svg" width="49%" /></picture></a>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_sql-dark.svg" /><img alt="llm-text-to-sql-qlora" src="assets/card_sql-light.svg" width="49%" /></picture>
+</p>
 
 <details>
-<summary>Technical notes &amp; screenshot slot</summary>
+<summary>Detailed project breakdown, metrics &amp; notes</summary>
 
-- Automated quality checks validate missing intervals, sensor spikes, and aggregate totals against Grid-India daily reports before updating downstream tables.
-- `[ADD CHART/SCREENSHOT: FastAPI ECharts dashboard preview]`
+1. **India Power Demand &amp; Weather Pipeline (`Built`)** — [`india-power-demand-pipeline`](https://github.com/randomaban-beep/india-power-demand-pipeline)  
+   Automated Python/SQL pipeline fusing **23,184** hourly grid records &amp; **270,720** weather observations across 6 cities with sensor-fault validation, Grid-India cross-checks, daily GitHub Actions CI, controlled OLS (`+7.76 GW/°C` above `25°C`; `R² 0.793 → 0.866`), and a FastAPI/ECharts dashboard.
+2. **Credit Card Default Risk &amp; Decision Engine (`Built`)** — [`Default-of-Credit-Card-Clients`](https://github.com/randomaban-beep/Default-of-Credit-Card-Clients)  
+   30K-account `LightGBM` pipeline with stratified 5-fold CV (`0.781` ROC-AUC, `3.13×` top-decile lift capturing `31.3%` of defaults), isotonic calibration (Brier `0.179 → 0.138`), 5:1 (`FN:FP`) cost-sensitive decisioning (`-11.2%` expected credit loss vs `0.5`), TreeSHAP attributions, and Pytest CI.
+3. **Market Impact &amp; Optimal Execution (`Built`)** — [`QR-Execution-Impact`](https://github.com/randomaban-beep/QR-Execution-Impact) *(prototype: [`exec-impact`](https://github.com/randomaban-beep/exec-impact))*  
+   Calibrated on **25M+ real spot trades** (Jan 2024 Binance `aggTrades`) across **500 randomized start timestamps**, confirming sub-linear impact (`δ = 0.633`, OOS `R² = 0.384` for `BTCUSDT`; `δ = 0.592`, OOS `R² = 0.356` for `ETHUSDT`); risk-neutral Almgren-Chriss ties TWAP while causal 7-day VWAP adds `~0.2–7 bps` shortfall.
+4. **RAGForge — Adaptive Hybrid RAG (`Built`)** — [`RAGForge`](https://github.com/randomaban-beep/RAGForge)  
+   Document Q&amp;A fusing `BM25` + dense retrieval with Reciprocal Rank Fusion (RRF), semantic routing, `CrossEncoder` reranking, and a multi-turn Streamlit UI with OpenAI generation and source attribution.
+5. **Talent Market Scout (`Built`)** — [`talent-market-scout`](https://github.com/randomaban-beep/talent-market-scout)  
+   Human-in-the-loop LangGraph `StateGraph` agent (`interrupt()`, `Command(resume=...)`, parallel `Send()`, `InMemoryStore`, Adzuna `@tool`, Pydantic brief + deterministic Python stats, Streamlit UI, 33 Pytest tests).
+6. **LLM Fine-Tuning for Text-to-SQL (`Built`)**  
+   4-bit `QLoRA` fine-tuning of `Qwen2.5-Coder-3B-Instruct` on **1,500** examples (single T4 GPU), lifting exact-match SQL accuracy **`58% → 69% (+11 pts)`** on a 200-example held-out set.
 
 </details>
 
----
-
-### 2. 🎯 Credit Card Default Risk & Decision Engine · `Built`
-<p>
-  <a href="https://github.com/randomaban-beep/Default-of-Credit-Card-Clients"><img src="https://img.shields.io/badge/Repo-Default--of--Credit--Card--Clients-181717?style=flat-square&logo=github" alt="Credit Card Default Risk repository" /></a>
-  <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=python&logoColor=white" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
-</p>
-
-<a href="https://github.com/randomaban-beep/Default-of-Credit-Card-Clients">
-  <img src="./assets/viz_credit.svg" alt="Animated decile lift chart: 0.781 ROC-AUC, 3.13x top-decile lift, -11.2% expected loss" width="100%" />
-</a>
-
-- **Problem:** Standard probability thresholds (`0.50`) misprice asymmetric credit defaults where false negatives cost far more than false positives.
-- **Approach:** Engineered a modular `LightGBM` pipeline with stratified 5-fold cross-validation, isotonic probability calibration, a `5:1` (`FN:FP`) cost-sensitive decision matrix, TreeSHAP feature attributions, and Pytest CI reporting.
-- **Result:** Across **30K accounts**, achieved **`0.781` ROC-AUC** and **`3.13×` top-decile lift** (capturing **`31.3%`** of defaults); isotonic calibration improved Brier score **`0.179 → 0.138`**, and cost-sensitive thresholding cut expected credit loss by **`11.2%`** vs. a `0.5` cutoff.
-
-<details>
-<summary>Technical notes &amp; screenshot slot</summary>
-
-- TreeSHAP attributions surfaced payment delays and credit utilization as the primary drivers of default risk.
-- `[ADD CHART/SCREENSHOT: calibration curve / TreeSHAP summary plot]`
-
-</details>
-
----
-
-### 3. 📈 Market Impact & Optimal Execution (`QR-Execution-Impact` / `exec-impact`) · `Built`
-<p>
-  <a href="https://github.com/randomaban-beep/QR-Execution-Impact"><img src="https://img.shields.io/badge/Repo-QR--Execution--Impact-181717?style=flat-square&logo=github" alt="QR Execution Impact repository" /></a>
-  <a href="https://github.com/randomaban-beep/exec-impact"><img src="https://img.shields.io/badge/Prototype-exec--impact-334155?style=flat-square&logo=github" alt="exec-impact prototype repository" /></a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-</p>
-
-<a href="https://github.com/randomaban-beep/QR-Execution-Impact">
-  <img src="./assets/viz_exec.svg" alt="Animated execution trajectory comparing TWAP and Almgren-Chriss schedules" width="100%" />
-</a>
-
-- **Problem:** Large parent orders incur slippage and adverse price impact when scheduled naively without accounting for market microstructure.
-- **Approach:** Fitted an empirical market-impact model on historical Binance `BTCUSDT` and `ETHUSDT` trade data (`aggTrades`) and built an execution simulator benchmarking `TWAP`, `VWAP`, and `Almgren-Chriss` schedules.
-- **Result:** Calibrated on **25M+ real spot trades** (Jan 2024) across **500 randomized start timestamps**, confirming sub-linear impact (`δ = 0.633`, OOS `R² = 0.384` for `BTCUSDT`; `δ = 0.592`, OOS `R² = 0.356` for `ETHUSDT`); risk-neutral Almgren-Chriss ties TWAP while causal 7-day VWAP incurs **`~0.2–7 bps`** higher shortfall.
-
-<details>
-<summary>Technical notes &amp; screenshot slot</summary>
-
-- Compares implementation shortfall across execution horizons and volatility regimes under temporary and permanent impact parameters.
-- `[ADD CHART/SCREENSHOT: TWAP vs VWAP vs Almgren-Chriss shortfall chart]`
-
-</details>
-
----
-
-### 4. 🔍 RAGForge — Adaptive Hybrid RAG · `Built`
-<p>
-  <a href="https://github.com/randomaban-beep/RAGForge"><img src="https://img.shields.io/badge/Repo-RAGForge-181717?style=flat-square&logo=github" alt="RAGForge repository" /></a>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-</p>
-
-<a href="https://github.com/randomaban-beep/RAGForge">
-  <img src="./assets/viz_rag.svg" alt="Animated RAGForge pipeline: BM25 and Dense retrieval into RRF routing and CrossEncoder rerank" width="100%" />
-</a>
-
-- **Problem:** Pure dense vector retrieval struggles on exact identifiers and domain terminology, while pure keyword search misses semantic paraphrases.
-- **Approach:** Built a document Q&A pipeline combining `BM25` lexical search and dense retrieval fused via **Reciprocal Rank Fusion (RRF)**, with semantic query routing, a `CrossEncoder` reranking stage, and a multi-turn Streamlit app with OpenAI generation and source attribution.
-- **Result:** Shipped an interactive multi-document Q&A application supporting file uploads, multi-turn conversation memory, hybrid lexical-semantic retrieval, and verifiable source citations.
-
-<details>
-<summary>Technical notes &amp; screenshot slot</summary>
-
-- Two-stage retrieval narrows high-recall RRF candidates down to high-precision CrossEncoder-reranked chunks before generation.
-- `[ADD CHART/SCREENSHOT: Streamlit RAGForge app screenshot]`
-
-</details>
-
----
-
-### 5. 🧠 LLM Fine-Tuning for Text-to-SQL · `Built`
-<p>
-  <img src="https://img.shields.io/badge/Code-Local%20%2F%20T4%20Notebook-334155?style=flat-square&logo=jupyter&logoColor=white" alt="Text-to-SQL notebook badge" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/QLoRA%204--bit-059669?style=flat-square" alt="QLoRA 4-bit" />
-  <img src="https://img.shields.io/badge/Qwen2.5--3B-4F46E5?style=flat-square" alt="Qwen2.5-Coder-3B-Instruct" />
-</p>
-
-<img src="./assets/viz_sql.svg" alt="Animated bar chart showing Text-to-SQL accuracy jump from 58% to 69% (+11 pts)" width="100%" />
-
-- **Problem:** General-purpose small open-weight models often emit invalid SQL syntax or wrong schema joins under few-shot prompting alone.
-- **Approach:** Fine-tuned `Qwen2.5-Coder-3B-Instruct` using 4-bit **QLoRA** on **1,500** curated examples using a single **T4 GPU**, and evaluated exact-match SQL accuracy against a 3-shot baseline on a **200-example** held-out test set.
-- **Result:** Improved exact-match SQL accuracy from **`58%` to `69%` (`+11 pts`)** on the 200-example held-out set.
-
-<details>
-<summary>Technical notes &amp; screenshot slot</summary>
-
-- 4-bit quantization kept training within single-T4 VRAM limits while preserving exact schema adherence.
-- `[ADD CHART/SCREENSHOT: 3-shot baseline vs QLoRA exact-match comparison]`
-
-</details>
-
----
-
-**Also built:** [`talent-market-scout`](https://github.com/randomaban-beep/talent-market-scout) *(human-in-the-loop LangGraph agent with `interrupt()`, parallel `Send()` batching, `InMemoryStore`, and live Adzuna `@tool` calls)* · [`Python-SQL-UI`](https://github.com/randomaban-beep/Python-SQL-UI) *(Streamlit + MySQL inventory & supply-chain dashboard)* · [`Uber-Demand-Prediction`](https://github.com/randomaban-beep/Uber-Demand-Prediction) · [`quantrisk`](https://github.com/randomaban-beep/quantrisk)
+**Also built:** [`Python-SQL-UI`](https://github.com/randomaban-beep/Python-SQL-UI) *(Streamlit + MySQL inventory &amp; supply-chain dashboard)* · [`Uber-Demand-Prediction`](https://github.com/randomaban-beep/Uber-Demand-Prediction) · [`quantrisk`](https://github.com/randomaban-beep/quantrisk)
 
 ---
 

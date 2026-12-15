@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="138" viewBox="0 0 410 138">
+<style>
+.fg,.mute{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.tagTxt,.metric{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadeout{to{opacity:0}}
+@keyframes flow{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+@keyframes barBob{0%,100%{transform:scaleY(.72)}50%{transform:scaleY(1.04)}}
+@keyframes pulseNode{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes sweep{0%{stroke-dashoffset:120}55%,100%{stroke-dashoffset:0}}
+.r{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+.f{opacity:0;animation:fade .8s ease forwards}
+
+@keyframes d1{0%,9%{fill:#404f64}17%,26%{fill:#406455}33%,42%{fill:#645540}50%,59%{fill:#584064}67%,76%{fill:#405e64}83%,92%{fill:#644740}100%{fill:#404f64}}
+@keyframes e1{0%,9%{stroke:#404f64}17%,26%{stroke:#406455}33%,42%{stroke:#645540}50%,59%{stroke:#584064}67%,76%{stroke:#405e64}83%,92%{stroke:#644740}100%{stroke:#404f64}}
+@keyframes d2{0%,9%{fill:#536b8d}17%,26%{fill:#538d75}33%,42%{fill:#8d7553}50%,59%{fill:#7a538d}67%,76%{fill:#53848d}83%,92%{fill:#8d5f53}100%{fill:#536b8d}}
+@keyframes e2{0%,9%{stroke:#536b8d}17%,26%{stroke:#538d75}33%,42%{stroke:#8d7553}50%,59%{stroke:#7a538d}67%,76%{stroke:#53848d}83%,92%{stroke:#8d5f53}100%{stroke:#536b8d}}
+@keyframes d3{0%,9%{fill:#748fb4}17%,26%{fill:#74b499}33%,42%{fill:#b49974}50%,59%{fill:#9f74b4}67%,76%{fill:#74a9b4}83%,92%{fill:#b48174}100%{fill:#748fb4}}
+@keyframes e3{0%,9%{stroke:#748fb4}17%,26%{stroke:#74b499}33%,42%{stroke:#b49974}50%,59%{stroke:#9f74b4}67%,76%{stroke:#74a9b4}83%,92%{stroke:#b48174}100%{stroke:#748fb4}}
+@keyframes d4{0%,9%{fill:#a7b9d2}17%,26%{fill:#a7d2c0}33%,42%{fill:#d2c0a7}50%,59%{fill:#c4a7d2}67%,76%{fill:#a7cbd2}83%,92%{fill:#d2b0a7}100%{fill:#a7b9d2}}
+@keyframes e4{0%,9%{stroke:#a7b9d2}17%,26%{stroke:#a7d2c0}33%,42%{stroke:#d2c0a7}50%,59%{stroke:#c4a7d2}67%,76%{stroke:#a7cbd2}83%,92%{stroke:#d2b0a7}100%{stroke:#a7b9d2}}
+.card{fill:#11161d;stroke:#262c36;stroke-width:1}
+.fg{fill:#e6edf3}
+.mute{fill:#8b949e}
+.tagTxt{fill:#9fb0c3}
+.tag{fill:none;stroke:#262c36;animation:e2 72s ease-in-out infinite}
+.edge{fill:none;stroke:#e6edf3;stroke-width:1.2;stroke-dasharray:1150;stroke-dashoffset:1150;opacity:.6;animation:draw 1.8s cubic-bezier(.6,0,.2,1) 0s forwards,fadeout 1.2s ease 1.9s forwards,e4 72s ease-in-out infinite}
+.arrow{stroke:#8b949e;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:e3 72s ease-in-out infinite}
+.a3{animation:d3 72s ease-in-out infinite}
+.a4{animation:d4 72s ease-in-out infinite}
+.s2{animation:e2 72s ease-in-out infinite}
+.s3{animation:e3 72s ease-in-out infinite}
+.s4{animation:e4 72s ease-in-out infinite}
+</style>
+<rect class="card" x=".5" y=".5" width="409" height="137" rx="12"/>
+<rect class="edge" x=".5" y=".5" width="409" height="137" rx="12"/>
+<text x="22" y="34" class="fg r" font-size="16" font-weight="700" style="animation-delay:0.15s">RAGForge</text>
+<g class="r" style="animation-delay:0.25s"><path class="arrow" d="M378 22 l8 8 l-8 8 M370 30 h15"/></g>
+<text x="22" y="59" class="mute r" font-size="12" style="animation-delay:0.35s">Hybrid BM25 + dense retrieval via RRF.</text>
+<text x="22" y="77" class="mute r" font-size="12" style="animation-delay:0.42s">Semantic routing + CrossEncoder rerank.</text>
+
+          <g transform="translate(302, 50)" opacity="0.9">
+            <circle class="a3" cx="6" cy="8" r="3.2"/>
+            <circle class="a3" cx="6" cy="26" r="3.2"/>
+            <line class="s3" style="stroke-dasharray:4 4;animation:flow 1.4s linear infinite,e3 72s ease-in-out infinite" x1="10" y1="9" x2="40" y2="17" stroke-width="1.5"/>
+            <line class="s3" style="stroke-dasharray:4 4;animation:flow 1.4s linear infinite,e3 72s ease-in-out infinite" x1="10" y1="25" x2="40" y2="17" stroke-width="1.5"/>
+            <circle class="a4" style="animation:pulseNode 2.2s ease-in-out infinite,d4 72s ease-in-out infinite" cx="44" cy="17" r="4.2"/>
+            <line class="s4" style="stroke-dasharray:4 4;animation:flow 1.4s linear infinite,e4 72s ease-in-out infinite" x1="49" y1="17" x2="74" y2="17" stroke-width="1.5"/>
+            <rect class="s4" x="74" y="10" width="11" height="14" rx="3" fill="none" stroke-width="1.5"/>
+          </g>
+        
+<g class="f" style="animation-delay:0.55s"><rect class="tag" x="22" y="102" width="81" height="20" rx="10"/><text x="62.5" y="115.5" text-anchor="middle" class="tagTxt" font-size="10.5">langchain</text></g><g class="f" style="animation-delay:0.55s"><rect class="tag" x="110" y="102" width="44" height="20" rx="10"/><text x="132.0" y="115.5" text-anchor="middle" class="tagTxt" font-size="10.5">rag</text></g><g class="f" style="animation-delay:0.55s"><rect class="tag" x="161" y="102" width="81" height="20" rx="10"/><text x="201.5" y="115.5" text-anchor="middle" class="tagTxt" font-size="10.5">streamlit</text></g>
+<text x="388" y="116" text-anchor="end" class="a4 metric f" font-size="11" font-weight="700" style="animation-delay:0.65s">hybrid</text>
+</svg>
