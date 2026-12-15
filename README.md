@@ -36,13 +36,13 @@
 
 ## About Me
 
-I'm **Md Aban Zeya**, a fourth-year B.Tech. undergraduate in **Chemical Engineering** at the **Indian Institute of Petroleum & Energy (IIPE), Visakhapatnam** (`2023–2027`), targeting roles across **Data Science & Analytics, ML/AI Engineering, and Quantitative Research**.
+I'm **Md Aban Zeya**, a fourth-year B.Tech. undergraduate in **Chemical Engineering** at the **Indian Institute of Petroleum & Energy (IIPE), Visakhapatnam** (`2023–2027`), exploring opportunities across **Data Analytics, Machine Learning, AI Engineering, and Quantitative Finance**.
 
-Chemical engineering trains you to model noisy physical systems under strict conservation and error bounds—I apply that same discipline to automated data pipelines, calibrated risk and market-impact models, and evaluation-backed LLM systems. Across internships, national engineering/quant competitions, and end-to-end projects, I focus on building systems that use real data, run reproducibly, and hold up under out-of-sample testing.
+Coming from a process-engineering background, I enjoy turning complex, noisy systems into clear, testable models—from statistical forecasting and decision engines to practical LLM applications.
 
-> **How I work:** **Real data only** (no synthetic shortcuts for validation) · **Reproducible pipelines** (CI-checked code and pinned workflows) · **Every claim backed by a test or backtest** (metrics on held-out sets or live logs).
-
-> **Selected results:** **`R² 0.793 → 0.866`** on daily grid & weather modeling · **`0.781` ROC-AUC / `-11.2%` expected credit loss** via calibrated LightGBM · **`58% → 69% (+11 pts)`** Text-to-SQL accuracy via 4-bit QLoRA.
+- 📊 **Data & Modeling:** Turning messy real-world datasets into clean pipelines, visual analytics, and interpretable statistical models.
+- 🤖 **AI & ML Systems:** Building retrieval-augmented workflows, fine-tuned open-weight models, and reliable agentic applications.
+- 📈 **Quant & Problem Solving:** Exploring market microstructure, risk modeling, and competitive ML, finance, and case challenges.
 
 ---
 
