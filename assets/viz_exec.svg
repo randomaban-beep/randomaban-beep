@@ -22,7 +22,7 @@
   <text x="86" y="64" fill="#34d399" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">Almgren-Chriss</text>
 
   <!-- Right: Summary -->
-  <text x="255" y="34" class="txt" font-size="13.5" font-weight="700">TWAP vs. VWAP vs. Almgren-Chriss Simulator</text>
-  <text x="255" y="56" class="sub" font-size="11.5">Market impact fitted on Binance BTCUSDT &amp; ETHUSDT aggTrades</text>
-  <text x="255" y="75" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="11">● Benchmark result: [ADD RESULT]</text>
+  <text x="255" y="34" class="txt" font-size="13.5" font-weight="700">25M+ Trades · δ = 0.633 (BTC) / 0.592 (ETH)</text>
+  <text x="255" y="56" class="sub" font-size="11.5">TWAP vs. Prior-7d VWAP vs. Almgren-Chriss (500 start times)</text>
+  <text x="255" y="75" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">● OOS R² 0.384 (BTC) / 0.356 (ETH) · Causal VWAP +0.2–7 bps</text>
 </svg>

@@ -16,7 +16,7 @@
 <a href="mailto:mdabanzeya571@gmail.com">
   <img src="https://img.shields.io/badge/Email-mdabanzeya571%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Send email to Md Aban Zeya" />
 </a>
-<a href="[RESUME_LINK]">
+<a href="https://drive.google.com/file/d/1CQo0dxYnzziRBckyZuN7WActRn36ZFK7/view?usp=drivesdk">
   <img src="https://img.shields.io/badge/Resume-View%20PDF-1F2937?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume PDF link" />
 </a>
 
@@ -129,7 +129,7 @@ Coming from a process-engineering background, I enjoy turning complex, noisy sys
 
 - **Problem:** Large parent orders incur slippage and adverse price impact when scheduled naively without accounting for market microstructure.
 - **Approach:** Fitted an empirical market-impact model on historical Binance `BTCUSDT` and `ETHUSDT` trade data (`aggTrades`) and built an execution simulator benchmarking `TWAP`, `VWAP`, and `Almgren-Chriss` schedules.
-- **Result:** **`[ADD RESULT]`**
+- **Result:** Calibrated on **25M+ real spot trades** (Jan 2024) across **500 randomized start timestamps**, confirming sub-linear impact (`δ = 0.633`, OOS `R² = 0.384` for `BTCUSDT`; `δ = 0.592`, OOS `R² = 0.356` for `ETHUSDT`); risk-neutral Almgren-Chriss ties TWAP while causal 7-day VWAP incurs **`~0.2–7 bps`** higher shortfall.
 
 <details>
 <summary>Technical notes &amp; screenshot slot</summary>
@@ -169,7 +169,7 @@ Coming from a process-engineering background, I enjoy turning complex, noisy sys
 
 ### 5. 🧠 LLM Fine-Tuning for Text-to-SQL · `Built`
 <p>
-  <a href="[TEXT_TO_SQL_REPO_URL]"><img src="https://img.shields.io/badge/Repo-%5BTEXT__TO__SQL__REPO__URL%5D-181717?style=flat-square&logo=github" alt="Text-to-SQL repository placeholder" /></a>
+  <img src="https://img.shields.io/badge/Code-Local%20%2F%20T4%20Notebook-334155?style=flat-square&logo=jupyter&logoColor=white" alt="Text-to-SQL notebook badge" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/QLoRA%204--bit-059669?style=flat-square" alt="QLoRA 4-bit" />
   <img src="https://img.shields.io/badge/Qwen2.5--3B-4F46E5?style=flat-square" alt="Qwen2.5-Coder-3B-Instruct" />
@@ -284,7 +284,7 @@ Coming from a process-engineering background, I enjoy turning complex, noisy sys
 
 ## Open to Opportunities
 
-Open to **Data Science / Analytics, ML & AI Engineering, and Quantitative Research** internships and 2027 graduate roles — reach me via [Email](mailto:mdabanzeya571@gmail.com), [LinkedIn](https://www.linkedin.com/in/md-aban-zeya-46050b295/), or [Resume]([RESUME_LINK]).
+Open to **Data Science / Analytics, ML & AI Engineering, and Quantitative Research** internships and 2027 graduate roles — reach me via [Email](mailto:mdabanzeya571@gmail.com), [LinkedIn](https://www.linkedin.com/in/md-aban-zeya-46050b295/), or [Resume](https://drive.google.com/file/d/1CQo0dxYnzziRBckyZuN7WActRn36ZFK7/view?usp=drivesdk).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/randomaban-beep/randomaban-beep/output/github-snake-dark.svg" />
