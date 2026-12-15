@@ -25,10 +25,33 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" />
+<img src="https://img.shields.io/badge/Machine%20Learning-1E293B?style=flat-square" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/Deep%20Learning-334155?style=flat-square" alt="Deep Learning" />
+<img src="https://img.shields.io/badge/Statistical%20Modeling-0F172A?style=flat-square" alt="Statistical Modeling" />
+<img src="https://img.shields.io/badge/Time%20Series%20Analysis-1E3A8A?style=flat-square" alt="Time Series Analysis" />
+
+<br />
+
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/XGBoost-189AB4?style=flat-square&logo=python&logoColor=white" alt="XGBoost" />
 <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=python&logoColor=white" alt="LightGBM" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/statsmodels-150458?style=flat-square&logo=python&logoColor=white" alt="statsmodels" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+
+<br />
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/LangSmith-1E293B?style=flat-square&logo=langchain&logoColor=white" alt="LangSmith" />
+<img src="https://img.shields.io/badge/RAG-4F46E5?style=flat-square" alt="RAG" />
+<img src="https://img.shields.io/badge/LLM%20Fine--Tuning-059669?style=flat-square" alt="LLM Fine-Tuning" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
 
 </div>
 
@@ -253,11 +276,6 @@ Coming from a process-engineering background, I enjoy turning complex, noisy sys
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
   <img src="https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Git and GitHub" />
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
-</p>
-
-<p>
-  <strong>Chemical &amp; Process Engineering:</strong><br />
-  <code>Aspen Plus</code> · <code>Heat Transfer</code> · <code>Fluid Mechanics</code> · <code>Process Control</code>
 </p>
 
 ---
