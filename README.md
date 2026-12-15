@@ -67,6 +67,10 @@ Coming from a process-engineering background, I enjoy turning complex, noisy sys
 - 🤖 **AI & ML Systems:** Building retrieval-augmented workflows, fine-tuned open-weight models, and reliable agentic applications.
 - 📈 **Quant & Problem Solving:** Exploring market microstructure, risk modeling, and competitive ML, finance, and case challenges.
 
+<p align="center">
+  <img src="./assets/viz_about.svg" alt="Visual summary of focus areas: Data and Modeling, AI and ML Systems, Quant and Risk" width="100%" />
+</p>
+
 ---
 
 ## Scholastic Achievements
