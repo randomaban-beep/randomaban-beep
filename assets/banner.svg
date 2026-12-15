@@ -1,0 +1,45 @@
+<svg width="860" height="156" viewBox="0 0 860 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bannerGrad" x1="0" y1="0" x2="860" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="52%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.22" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .wave1 {
+      animation: shift1 9s ease-in-out infinite alternate;
+    }
+    .wave2 {
+      animation: shift2 12s ease-in-out infinite alternate;
+    }
+    @keyframes shift1 {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-38px); }
+    }
+    @keyframes shift2 {
+      from { transform: translateX(-30px); }
+      to { transform: translateX(12px); }
+    }
+  </style>
+
+  <rect width="860" height="156" rx="12" fill="url(#bannerGrad)" />
+
+  <!-- Subtle animated signal waves inside clipped bounds -->
+  <g opacity="0.9">
+    <path class="wave1" d="M 0 116 Q 110 88, 220 112 T 440 108 T 660 114 T 900 106 L 900 160 L 0 160 Z" fill="url(#waveGrad)" />
+    <path class="wave2" d="M 0 128 Q 140 102, 270 124 T 540 118 T 810 126 T 940 116 L 940 160 L 0 160 Z" fill="#0D1117" opacity="0.32" />
+  </g>
+
+  <text x="430" y="68" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+    Md Aban Zeya
+  </text>
+  <text x="430" y="100" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">
+    Data Science · ML &amp; AI Engineering · Quantitative Research
+  </text>
+</svg>
